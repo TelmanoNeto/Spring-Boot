@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9a0a2f18-5adf-4efc-a695-8fd47807bed7" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Anotacoes.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todolist/src/main/java/br/com/telmanoneto/todolist/controller/MinhaPrimeiraController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/todolist/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/todolist/mvnw.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/todolist/src/main/java/br/com/telmanoneto/todolist/TodolistApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/todolist/src/main/java/br/com/telmanoneto/todolist/TodolistApplication.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "TelmanoNeto"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/TelmanoNeto/Spring-Boot",
+    "accountId": "47603a8d-0009-4d2d-a232-77bc08e19d62"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="32TeOq5Yi7Cr5vPGY6JrzqRd7IO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/virtus/Telmano/Spring-Boot/todolist",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.runner"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9a0a2f18-5adf-4efc-a695-8fd47807bed7" name="Changes" comment="" />
+      <created>1757448962395</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757448962395</updated>
+    </task>
+    <servers />
+  </component>
+</project>
